@@ -1,6 +1,6 @@
 export default class FazendaService {
     constructor() {
-        this.baseURL = 'https://projetoagro.onrender.com/';
+        this.baseURL = import.meta.env.VITE_API_URL;
     }
 
     async getAll() {
